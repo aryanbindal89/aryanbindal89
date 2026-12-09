@@ -1,429 +1,438 @@
 
-<!-- ═══════════════════ HEADER ═══════════════════ -->
+<!--
+    PROJECT NEXUS
+    ARYAN AGRAWAL
+    Software Engineering | Artificial Intelligence | Cybersecurity
+-->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:050505,35:101025,70:32165D,100:00D9FF&text=ARYAN%20AGRAWAL&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20SECURITY%20EXPLORER&descSize=16&descAlignY=55"/>
+<img width="100%" src="./assets/banners/header.svg" alt="Aryan Agrawal"/>
 
-<a href="https://github.com/aryanbindal89">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2800&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&height=65&lines=Initializing+Developer+Profile...;Full+Stack+Developer;Cybersecurity+Enthusiast;Generative+AI+Explorer;Building+Ideas+Into+Reality;Learning.+Breaking.+Building.+Repeating." alt="Typing SVG"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=FF4655&center=true&vCenter=true&width=800&height=60&lines=Hello+World%2C+I'm+Aryan.;Full+Stack+Developer;Artificial+Intelligence+Explorer;Cybersecurity+Enthusiast;Not+just+writing+code.+Engineering+possibilities." alt="Typing animation"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-BUILDING_THE_FUTURE-00D9FF?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/FOCUS-AI_%26_CYBERSECURITY-A855F7?style=for-the-badge&labelColor=0D1117"/>
+<a href="https://github.com/aryanbindal89">
+<img src="https://komarev.com/ghpvc/?username=aryanbindal89&label=PROFILE+VIEWS&color=FF4655&style=flat-square"/>
+</a>
+&nbsp;
+<a href="https://github.com/aryanbindal89?tab=followers">
+<img src="https://img.shields.io/github/followers/aryanbindal89?label=FOLLOWERS&style=flat-square&color=FF4655&labelColor=161616"/>
+</a>
+&nbsp;
+<a href="https://github.com/aryanbindal89?tab=repositories">
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faryanbindal89&query=%24.public_repos&label=REPOSITORIES&style=flat-square&color=FF4655&labelColor=161616"/>
+</a>
 
 <br/><br/>
 
-<a href="https://github.com/aryanbindal89">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 <a href="https://www.linkedin.com/in/aryan-agrawal-51533b266">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:aryanbindal86@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=FF4655"/>
+</a>
+<a href="https://github.com/aryanbindal89">
+<img src="https://img.shields.io/badge/GitHub-161616?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=aryanbindal89&label=PROFILE+VISITORS&color=00D9FF&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/aryanbindal89?label=FOLLOWERS&style=flat-square&color=A855F7"/>
-<img src="https://img.shields.io/github/stars/aryanbindal89?label=STARS&style=flat-square&color=00D9FF"/>
+<h3>「 Create what doesn't exist. Understand what does. 」</h3>
+
+<sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; ARTIFICIAL INTELLIGENCE &nbsp; / &nbsp; CYBERSECURITY</sub>
 
 </div>
 
-<!-- ═══════════════════ ABOUT ME ═══════════════════ -->
+<img src="./assets/banners/divider.svg" width="100%"/>
 
-## ⌁ 01. Who Am I?
+<!-- 01 : IDENTITY -->
 
-<img align="right" width="290" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation"/>
+## ⌬ 01. Behind the Screen
 
-I'm **Aryan Agrawal**, a developer driven by curiosity, creativity, and the desire to solve real-world problems through technology.
+<table>
+<tr>
+<td width="58%" valign="top">
 
-My interests live at the intersection of **Software Engineering, Artificial Intelligence, and Cybersecurity.**
+### Hey, I'm Aryan.
 
-I enjoy building intelligent applications, understanding how systems work, exploring security concepts, and transforming ambitious ideas into practical solutions.
+A Computer Science undergraduate with a passion for building intelligent software, understanding digital systems and exploring the boundaries of technology.
 
-- 🎓 Computer Science Undergraduate
-- 💻 Full Stack Developer
-- 🛡️ Cybersecurity & Ethical Hacking Learner
-- 🤖 Generative AI Enthusiast
-- 🏆 Hackathon & CTF Enthusiast
-- 🌱 Constantly experimenting and learning
+I believe that great engineering begins with asking better questions.
 
-<br clear="both"/>
-
-<!-- ═══════════════════ TERMINAL ═══════════════════ -->
-
-## ⌁ 02. Developer Terminal
-
-```bash
-┌──(aryan㉿developer)-[~]
-└─$ whoami
-
-Aryan Agrawal
-Full Stack Developer | AI Explorer | Security Enthusiast
-
-┌──(aryan㉿developer)-[~]
-└─$ cat mission.txt
-
-> Build technology that solves meaningful problems.
-> Understand systems beyond their surface.
-> Make software intelligent, secure and accessible.
-> Never stop learning.
-
-┌──(aryan㉿developer)-[~]
-└─$ ./future.sh
-
-[✓] Curiosity initialized
-[✓] Creativity loaded
-[✓] Developer mindset activated
-[✓] Security awareness enabled
-[+] Learning in progress...
-
-STATUS: READY TO INNOVATE
-```
-
-<!-- ═══════════════════ DEVELOPER DNA ═══════════════════ -->
-
-## ⌁ 03. Developer DNA
-
-```javascript
-const aryan = {
-    identity: {
-        name: "Aryan Agrawal",
-        location: "India 🇮🇳",
-        role: "Developer & Technology Explorer"
-    },
-
-    domains: [
-        "Full Stack Development",
+```python
+class Developer:
+    name = "Aryan Agrawal"
+    location = "India"
+    interests = [
         "Artificial Intelligence",
         "Cybersecurity",
-        "Problem Solving"
-    ],
-
-    languages: ["Python", "JavaScript", "C", "Java"],
-
-    development: {
-        frontend: ["React", "Tailwind CSS", "Bootstrap"],
-        backend: ["Django", "REST APIs"],
-        database: ["SQLite", "PostgreSQL"]
-    },
-
-    security: {
-        interests: [
-            "Web Application Security",
-            "Ethical Hacking",
-            "Bug Bounty",
-            "Capture The Flag"
-        ],
-        environment: "Kali Linux"
-    },
-
-    artificialIntelligence: {
-        exploring: [
-            "Generative AI",
-            "LLM Applications",
-            "AI Agents",
-            "Prompt Engineering"
-        ]
-    },
-
-    currentlyLearning: [
-        "Data Structures & Algorithms",
-        "Machine Learning",
-        "Cybersecurity",
-        "System Design"
-    ],
-
-    philosophy: "Stay curious. Build boldly. Learn endlessly."
-};
+        "Software Engineering"
+    ]
+    mindset = "Never stop exploring"
+    mission = "Build with purpose"
 ```
 
-<!-- ═══════════════════ TECH STACK ═══════════════════ -->
-
-## ⌁ 04. Technology Arsenal
-
-<div align="center">
-
-### ⟨ Programming Languages ⟩
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts&theme=dark"/>
-
-### ⟨ Frontend Engineering ⟩
-
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite&theme=dark"/>
-
-### ⟨ Backend & Database ⟩
-
-<img src="https://skillicons.dev/icons?i=django,sqlite,postgres&theme=dark"/>
-
-### ⟨ Artificial Intelligence ⟩
-
-<img src="https://img.shields.io/badge/Generative_AI-00D9FF?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/LLM_Applications-A855F7?style=for-the-badge"/>
-
-### ⟨ Cybersecurity Toolkit ⟩
-
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
-
-### ⟨ Development Environment ⟩
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows,npm,figma&theme=dark"/>
-
-</div>
-
-<!-- ═══════════════════ DOMAINS ═══════════════════ -->
-
-## ⌁ 05. My Technology Universe
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>💻 Software Engineering</h3>
-
-- Responsive web applications
-- Full stack development
-- REST API integration
-- Authentication systems
-- Database-driven applications
-- Modern UI/UX development
-
 </td>
-<td width="50%" valign="top">
+<td width="42%" align="center" valign="middle">
 
-<h3>🤖 Artificial Intelligence</h3>
-
-- Generative AI applications
-- Intelligent chatbots
-- AI-powered automation
-- Large Language Models
-- Prompt engineering
-- AI-assisted development
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🛡️ Cybersecurity</h3>
-
-- Web application security
-- Vulnerability assessment concepts
-- OWASP Top 10
-- Capture The Flag challenges
-- Responsible bug bounty research
-- Ethical hacking in authorized environments
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🧠 Problem Solving</h3>
-
-- Data structures and algorithms
-- Logical thinking
-- Competitive programming
-- Debugging and optimization
-- Hackathon problem statements
-- Real-world software solutions
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════ PROJECTS ═══════════════════ -->
-
-## ⌁ 06. Featured Projects
-
-<div align="center">
-
-<i>Ideas are only the beginning. Execution makes them real.</i>
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🤖 AIChat</h3>
-
-An AI-powered conversational platform featuring authentication, intelligent responses and persistent conversation history.
-
-**Technology**
-
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django"/>
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-
-<a href="https://github.com/aryanbindal89/AIChat">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🧑‍💻 CodeMentor AI</h3>
-
-An intelligent code review assistant designed to help developers understand, improve and debug their code using AI.
-
-**Technology**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square"/>
-<img src="https://img.shields.io/badge/Generative_AI-A855F7?style=flat-square"/>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>🏥 CareLoop</h3>
-
-A healthcare platform concept connecting patients with registered local doctors and clinics through a streamlined digital experience.
-
-**Technology**
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square"/>
-<img src="https://img.shields.io/badge/Healthcare_Tech-00C853?style=flat-square"/>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>📋 Small Business Compliance Assistant</h3>
-
-A platform designed to simplify regulatory compliance, document management and renewal tracking for small businesses.
-
-**Technology**
-
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Automation-A855F7?style=flat-square"/>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>🚨 RescueGrid</h3>
-
-A disaster-management platform concept connecting victims, volunteers, hospitals and rescue teams for better emergency coordination.
-
-<img src="https://img.shields.io/badge/Social_Impact-FF4444?style=flat-square"/>
-<img src="https://img.shields.io/badge/Disaster_Management-00D9FF?style=flat-square"/>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🎓 SkillShare</h3>
-
-A peer-to-peer learning platform designed to help students exchange skills and discover relevant learning opportunities.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square"/>
-<img src="https://img.shields.io/badge/EdTech-A855F7?style=flat-square"/>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/aryanbindal89?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-</a>
-
-</div>
-
-<!-- ═══════════════════ ACHIEVEMENTS ═══════════════════ -->
-
-## ⌁ 07. Beyond the Code
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/IDEATHON-2ND_POSITION-C0C0C0?style=for-the-badge&logo=target&logoColor=white&labelColor=0D1117"/>
-
-<img src="https://img.shields.io/badge/HACKATHONS-PARTICIPANT-00D9FF?style=for-the-badge&labelColor=0D1117"/>
-
-<img src="https://img.shields.io/badge/CTF-SECURITY_EXPLORER-A855F7?style=for-the-badge&labelColor=0D1117"/>
-
-</div>
-
-I believe the best learning happens outside comfort zones, through hackathons, collaborative projects, security challenges and continuous experimentation.
-
-<!-- ═══════════════════ ROADMAP ═══════════════════ -->
-
-## ⌁ 08. Current Learning Roadmap
-
-```text
-╔══════════════════════════════════════════════════╗
-║              DEVELOPER ROADMAP                  ║
-╠══════════════════════════════════════════════════╣
-║  [✓] Programming Fundamentals                   ║
-║  [✓] Frontend Development                        ║
-║  [✓] Backend Development                         ║
-║  [~] Data Structures & Algorithms               ║
-║  [~] Generative AI Applications                  ║
-║  [~] Ethical Hacking & Cybersecurity             ║
-║  [~] Machine Learning                           ║
-║  [ ] Advanced System Design                     ║
-║  [ ] Cloud Engineering & DevOps                 ║
-╠══════════════════════════════════════════════════╣
-║  CURRENT STATUS: ALWAYS EVOLVING                 ║
-╚══════════════════════════════════════════════════╝
-```
-
-<!-- ═══════════════════ ANALYTICS ═══════════════════ -->
-
-## ⌁ 09. GitHub Intelligence Dashboard
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryanbindal89&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=A855F7&text_color=C9D1D9&ring_color=00D9FF&rank_icon=github&border_radius=12"/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanbindal89&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&border_radius=12&langs_count=8"/>
+<img src="./assets/animations/developer.png" width="100%" alt="Developer workspace"/>
 
 <br/><br/>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=aryanbindal89&hide_border=true&background=0D1117&ring=00D9FF&fire=A855F7&currStreakLabel=00D9FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=12"/>
+<sub>THE WORLD IS FULL OF PROBLEMS.</sub>
 
-</div>
+<sub>ENGINEERING IS HOW WE ANSWER.</sub>
 
-<!-- ═══════════════════ ACTIVITY GRAPH ═══════════════════ -->
-
-## ⌁ 10. Contribution Timeline
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aryanbindal89&bg_color=0D1117&color=00D9FF&line=A855F7&point=FFFFFF&area=true&area_color=A855F7&hide_border=true&custom_title=Building%20The%20Future%20One%20Commit%20At%20A%20Time"/>
-
-</div>
-
-<!-- ═══════════════════ TROPHIES ═══════════════════ -->
-
-## ⌁ 11. GitHub Achievement Vault
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=aryanbindal89&theme=discord&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6"/>
+<img src="./assets/animations/terminal.svg" width="100%" alt="Developer terminal"/>
 
 </div>
 
-<!-- ═══════════════════ PROFILE SUMMARY ═══════════════════ -->
+<img src="./assets/banners/divider.svg" width="100%"/>
 
-## ⌁ 12. Developer Activity Report
+<!-- 02 : DOMAINS -->
+
+## ⌬ 02. My Technology Universe
+
+<div align="center">
+
+<img src="./assets/animations/universe.svg" width="100%" alt="Technology universe"/>
+
+</div>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+<img width="55" src="https://skillicons.dev/icons?i=react&theme=dark"/>
+
+### DEVELOPMENT
+
+Full Stack Applications
+
+Backend Architecture
+
+REST API Integration
+
+Database Management
+
+<sub>BUILDING THE EXPERIENCE</sub>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<img width="55" src="https://skillicons.dev/icons?i=python&theme=dark"/>
+
+### INTELLIGENCE
+
+Generative AI
+
+LLM Applications
+
+AI-powered Automation
+
+Machine Learning
+
+<sub>EXPLORING THE INTELLIGENCE</sub>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<img width="55" src="https://skillicons.dev/icons?i=kali&theme=dark"/>
+
+### CYBERSECURITY
+
+Web Application Security
+
+Ethical Hacking
+
+CTF Challenges
+
+Responsible Bug Bounty
+
+<sub>UNDERSTANDING THE SYSTEM</sub>
+
+</td>
+</tr>
+</table>
+
+<img src="./assets/banners/divider.svg" width="100%"/>
+
+<!-- 03 : EXPERIENCE -->
+
+## ⌬ 03. Experience & Milestones
+
+<details open>
+<summary><b>◈ Technical Support Internship | GAO Group of Companies</b></summary>
+
+<br/>
+
+**Domain:** Technical Support
+
+Developing professional experience in technical problem-solving, communication and technology-related workflows.
+
+</details>
+
+<details open>
+<summary><b>◈ Ideathon | Second Position</b></summary>
+
+<br/>
+
+Secured second position in an ideathon through innovative problem-solving, idea development and teamwork.
+
+</details>
+
+<details>
+<summary><b>◈ Hackathons & Capture The Flag Challenges</b></summary>
+
+<br/>
+
+Exploring real-world problem statements, collaborative development, cybersecurity challenges and logical problem-solving through competitive events.
+
+</details>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/IDEATHON-2ND_POSITION-FF4655?style=for-the-badge&labelColor=161616"/>
+<img src="https://img.shields.io/badge/HACKATHONS-BUILDER-FF4655?style=for-the-badge&labelColor=161616"/>
+<img src="https://img.shields.io/badge/CTF-EXPLORER-FF4655?style=for-the-badge&labelColor=161616"/>
+
+</div>
+
+<img src="./assets/banners/divider.svg" width="100%"/>
+
+<!-- 04 : PROJECTS -->
+
+## ⌬ 04. The Project Archive
+
+<div align="center">
+
+<i>Every project begins with a question. Every solution begins with curiosity.</i>
+
+<br/><br/>
+
+<a href="https://github.com/aryanbindal89/AIChat">
+<img width="85%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=AIChat&hide_border=false&border_color=303030&bg_color=101010&title_color=FF4655&icon_color=FF4655&text_color=E6E6E6&border_radius=8" alt="AIChat repository"/>
+</a>
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<sub>01 / ARTIFICIAL INTELLIGENCE</sub>
+
+### AIChat
+
+AI-powered conversational platform with intelligent responses, user authentication and persistent chat history.
+
+<img src="https://skillicons.dev/icons?i=python,django,sqlite&theme=dark"/>
+
+[Explore Repository ↗](https://github.com/aryanbindal89/AIChat)
+
+</td>
+<td width="50%" valign="top">
+
+<sub>02 / DEVELOPER PRODUCTIVITY</sub>
+
+### CodeMentor AI
+
+An intelligent code review assistant helping developers understand, debug and improve their code.
+
+<img src="https://skillicons.dev/icons?i=python,django&theme=dark"/>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<sub>03 / HEALTHCARE TECHNOLOGY</sub>
+
+### CareLoop
+
+A digital healthcare platform connecting patients with registered local doctors and clinics.
+
+<img src="https://skillicons.dev/icons?i=react,django&theme=dark"/>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>04 / BUSINESS AUTOMATION</sub>
+
+### Compliance Assistant
+
+Simplifying regulatory compliance, document management and renewal tracking for small businesses.
+
+<img src="https://skillicons.dev/icons?i=django,js,sqlite&theme=dark"/>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<sub>05 / SOCIAL INNOVATION</sub>
+
+### RescueGrid
+
+A disaster-management platform concept for connecting victims, volunteers and emergency response teams.
+
+`Social Impact` `Disaster Management`
+
+</td>
+<td width="50%" valign="top">
+
+<sub>06 / EDUCATION TECHNOLOGY</sub>
+
+### SkillShare
+
+A peer-to-peer learning platform designed to connect students through knowledge and skill exchange.
+
+<img src="https://skillicons.dev/icons?i=react,django&theme=dark"/>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>◈ Explore more experiments and projects</b></summary>
+
+<br/>
+
+| Project | Domain |
+|:---|:---|
+| College Event Hub | Event Management |
+| Hotel Management System | Backend Development |
+| Windows Active Firewall | Defensive Security |
+| Human Movement Analysis | Computer Vision |
+| Drone Simulation | Robotics Exploration |
+| Yaadon Ka Lifafa | Web Development |
+
+</details>
+
+<div align="center">
+
+<br/>
+
+<a href="https://github.com/aryanbindal89?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_COMPLETE_ARCHIVE-FF4655?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+<img src="./assets/banners/divider.svg" width="100%"/>
+
+<!-- PHILOSOPHY -->
+
+<div align="center">
+
+<img src="./assets/quotes/philosophy.svg" width="100%" alt="Developer philosophy"/>
+
+</div>
+
+<!-- 05 : TECH STACK -->
+
+## ⌬ 05. Technical Arsenal
+
+<div align="center">
+
+<sub>01 / PROGRAMMING LANGUAGES</sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts&theme=dark"/>
+
+<br/><br/>
+
+<sub>02 / WEB ENGINEERING</sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=react,django,html,css,tailwind,bootstrap,vite&theme=dark"/>
+
+<br/><br/>
+
+<sub>03 / DATABASE SYSTEMS</sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=sqlite,postgres&theme=dark"/>
+
+<br/><br/>
+
+<sub>04 / DEVELOPMENT ENVIRONMENT</sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,kali,windows,npm&theme=dark"/>
+
+<br/><br/>
+
+<sub>05 / ARTIFICIAL INTELLIGENCE</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Generative_AI-161616?style=for-the-badge&logoColor=FF4655"/>
+<img src="https://img.shields.io/badge/Gemini_API-161616?style=for-the-badge&logo=googlegemini&logoColor=FF4655"/>
+<img src="https://img.shields.io/badge/Hugging_Face-161616?style=for-the-badge&logo=huggingface&logoColor=FF4655"/>
+<img src="https://img.shields.io/badge/LLM_Applications-161616?style=for-the-badge"/>
+
+<br/><br/>
+
+<sub>06 / CYBERSECURITY TOOLKIT</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Burp_Suite-161616?style=for-the-badge&logo=burpsuite&logoColor=FF4655"/>
+<img src="https://img.shields.io/badge/Wireshark-161616?style=for-the-badge&logo=wireshark&logoColor=FF4655"/>
+<img src="https://img.shields.io/badge/Nmap-161616?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OWASP-161616?style=for-the-badge&logo=owasp&logoColor=FF4655"/>
+
+</div>
+
+<img src="./assets/banners/divider.svg" width="100%"/>
+
+<!-- 06 : ANALYTICS -->
+
+## ⌬ 06. Engineering Analytics
+
+<div align="center">
+
+<sub>THE NUMBERS BEHIND THE JOURNEY</sub>
+
+<br/><br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryanbindal89&show_icons=true&hide_border=true&bg_color=101010&title_color=FF4655&icon_color=FF4655&text_color=E6E6E6&ring_color=FF4655&border_radius=8&rank_icon=github" alt="GitHub statistics"/>
+
+<img width="49%" src="https://streak-stats.demolab.com/?user=aryanbindal89&hide_border=true&background=101010&ring=FF4655&fire=FF4655&currStreakLabel=FF4655&sideNums=E6E6E6&sideLabels=E6E6E6&dates=999999&currStreakNum=FFFFFF&border_radius=8" alt="Contribution streak"/>
+
+<br/><br/>
+
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanbindal89&layout=donut&hide_border=true&bg_color=101010&title_color=FF4655&text_color=E6E6E6&border_radius=8" alt="Top languages"/>
+
+<img width="55%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aryanbindal89&theme=github_dark&utcOffset=5.5" alt="Productive time"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aryanbindal89&bg_color=101010&color=FF4655&line=FF4655&point=FFFFFF&area=true&area_color=FF4655&hide_border=true&custom_title=THE%20ENGINEERING%20TIMELINE" alt="Contribution timeline"/>
+
+</div>
+
+<details>
+<summary><b>◈ Expand detailed developer analytics</b></summary>
+
+<br/>
 
 <div align="center">
 
@@ -431,74 +440,125 @@ I believe the best learning happens outside comfort zones, through hackathons, c
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryanbindal89&theme=github_dark"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aryanbindal89&theme=github_dark&utcOffset=5.5"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aryanbindal89&theme=github_dark"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=aryanbindal89&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6"/>
 
 </div>
 
-<!-- ═══════════════════ SNAKE ═══════════════════ -->
+</details>
 
-## ⌁ 13. Contribution Snake
+<img src="./assets/banners/divider.svg" width="100%"/>
+
+<!-- 07 : CONTRIBUTION GAME -->
+
+## ⌬ 07. Contribution Playground
 
 <div align="center">
+
+<!--
+Uncomment this picture block after the snake workflow
+has generated the files in the output branch.
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryanbindal89/aryanbindal89/output/github-contribution-grid-snake-dark.svg"/>
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aryanbindal89/aryanbindal89/output/github-contribution-grid-snake.svg"/>
-<img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/aryanbindal89/aryanbindal89/output/github-contribution-grid-snake.svg"/>
+<img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/aryanbindal89/aryanbindal89/output/github-contribution-grid-snake.svg"/>
 </picture>
+-->
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryanbindal89&theme=github_dark" width="100%" alt="Contribution history"/>
+
+<sub>ONE COMMIT AT A TIME. ONE STEP CLOSER.</sub>
 
 </div>
 
-<!-- ═══════════════════ COLLABORATION ═══════════════════ -->
+<img src="./assets/banners/divider.svg" width="100%"/>
 
-## ⌁ 14. Let's Build Something Extraordinary
+<!-- 08 : CURRENT FOCUS -->
+
+## ⌬ 08. What's Running Right Now?
+
+```text
+╭──────────────────────────────────────────────────╮
+│                 ACTIVE PROCESSES                 │
+├──────────────────────────────────────────────────┤
+│                                                  │
+│  ● Generative AI & LLMs          EXPLORING        │
+│  ● Full Stack Development       BUILDING         │
+│  ● Ethical Hacking              LEARNING         │
+│  ● Data Structures              PRACTICING       │
+│  ● Machine Learning             EXPLORING        │
+│  ○ Advanced System Design       QUEUED           │
+│  ○ Cloud & DevOps               QUEUED           │
+│                                                  │
+├──────────────────────────────────────────────────┤
+│  SYSTEM STATUS : CONTINUOUS IMPROVEMENT          │
+╰──────────────────────────────────────────────────╯
+```
 
 <div align="center">
 
-I'm interested in collaborating on:
-
-<img src="https://img.shields.io/badge/AI_PROJECTS-00D9FF?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/OPEN_SOURCE-A855F7?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/CYBERSECURITY-FF4444?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/HACKATHONS-00C853?style=for-the-badge&labelColor=0D1117"/>
-
-<br/><br/>
-
-**Have an interesting idea, challenging problem, or exciting opportunity?**
-
-**Let's connect and turn it into something meaningful.**
-
-<br/>
-
-<a href="https://www.linkedin.com/in/aryan-agrawal-51533b266">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:aryanbindal86@gmail.com">
-<img src="https://img.shields.io/badge/SAY_HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<img src="./assets/quotes/motivation.svg" width="100%" alt="Developer mindset"/>
 
 </div>
 
-<!-- ═══════════════════ PHILOSOPHY ═══════════════════ -->
+<img src="./assets/banners/divider.svg" width="100%"/>
 
-## ⌁ 15. My Philosophy
+<!-- 09 : QUOTES -->
+
+## ⌬ 09. A Thought Beyond Technology
 
 <div align="center">
 
 <h3>
-"Don't just learn technology.<br/>
-Understand it. Challenge it. Build with it."
+The greatest thing about knowledge<br/>
+is that there is always more to discover.
 </h3>
 
-<code>while (curiosity) { learn(); build(); improve(); }</code>
+<br/>
+
+<img width="75%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Developer quote"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Thanks+for+exploring+my+universe!;The+journey+has+just+begun...;Keep+Learning.+Keep+Building.;See+you+in+the+next+commit!"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:00D9FF,50:32165D,100:050505&section=footer"/>
+<code>while (curiosity) { learn(); build(); evolve(); }</code>
 
 </div>
 
-<!-- Designed with curiosity, creativity and code. -->
+<img src="./assets/banners/divider.svg" width="100%"/>
+
+<!-- 10 : CONNECT -->
+
+<div align="center">
+
+<h2>Let's Build Something That Matters.</h2>
+
+I am open to meaningful collaborations, innovative projects,<br/>
+open-source contributions and conversations about technology.
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/aryan-agrawal-51533b266">
+<img src="https://img.shields.io/badge/LET'S_CONNECT-161616?style=for-the-badge&logo=linkedin&logoColor=FF4655"/>
+</a>
+<a href="mailto:aryanbindal86@gmail.com">
+<img src="https://img.shields.io/badge/SAY_HELLO-161616?style=for-the-badge&logo=gmail&logoColor=FF4655"/>
+</a>
+<a href="https://github.com/aryanbindal89">
+<img src="https://img.shields.io/badge/FOLLOW_MY_JOURNEY-161616?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=FF4655&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+universe.;The+story+is+still+being+written.;See+you+in+the+next+commit." alt="Closing message"/>
+
+<img src="./assets/banners/footer.svg" width="100%" alt="Developer footer"/>
+
+<sub>DESIGNED WITH CURIOSITY · ENGINEERED WITH PURPOSE</sub>
+
+</div>
+
+<!-- END OF PROJECT NEXUS -->
