@@ -1,280 +1,310 @@
 
 <!--
-    PROJECT NEXUS
-    ARYAN AGRAWAL
-    Software Engineering | Artificial Intelligence | Cybersecurity
+╔════════════════════════════════════════════════════╗
+║                    N E X U S                       ║
+║              THE ARCHITECTURE OF CURIOSITY         ║
+║                                                    ║
+║              AUTHOR : ARYAN AGRAWAL                ║
+║              SYSTEM : DEVELOPER PROFILE            ║
+║              STATUS : CONTINUOUS EVOLUTION         ║
+╚════════════════════════════════════════════════════╝
 -->
 
 <div align="center">
 
-<img width="100%" src="./assets/banners/header.svg" alt="Aryan Agrawal"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:0B0C10,50:351019,100:FF334F&text=ARYAN%20AGRAWAL&fontSize=55&fontColor=FFFFFF&stroke=FF334F&strokeWidth=1&animation=fadeIn&fontAlignY=42&desc=THE%20ARCHITECTURE%20OF%20CURIOSITY&descSize=16&descAlignY=65"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=FF4655&center=true&vCenter=true&width=800&height=60&lines=Hello+World%2C+I'm+Aryan.;Full+Stack+Developer;Artificial+Intelligence+Explorer;Cybersecurity+Enthusiast;Not+just+writing+code.+Engineering+possibilities." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1200&color=FF334F&center=true&vCenter=true&width=800&height=55&lines=Initializing+NEXUS...;Software+Developer;Artificial+Intelligence+Explorer;Cybersecurity+Enthusiast;Curiosity+is+my+operating+system.;Imagination+is+my+only+limit." alt="Developer introduction"/>
 
 <br/>
 
-<a href="https://github.com/aryanbindal89">
-<img src="https://komarev.com/ghpvc/?username=aryanbindal89&label=PROFILE+VIEWS&color=FF4655&style=flat-square"/>
-</a>
-&nbsp;
-<a href="https://github.com/aryanbindal89?tab=followers">
-<img src="https://img.shields.io/github/followers/aryanbindal89?label=FOLLOWERS&style=flat-square&color=FF4655&labelColor=161616"/>
-</a>
-&nbsp;
-<a href="https://github.com/aryanbindal89?tab=repositories">
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faryanbindal89&query=%24.public_repos&label=REPOSITORIES&style=flat-square&color=FF4655&labelColor=161616"/>
-</a>
+<sub>EST. WITH CURIOSITY &nbsp; • &nbsp; BUILT WITH LOGIC &nbsp; • &nbsp; POWERED BY PURPOSE</sub>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/aryan-agrawal-51533b266">
-<img src="https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:aryanbindal86@gmail.com">
-<img src="https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=FF4655"/>
-</a>
-<a href="https://github.com/aryanbindal89">
-<img src="https://img.shields.io/badge/GitHub-161616?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GITHUB-0B0C10?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/aryanbindal89)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B0C10?style=for-the-badge&logo=linkedin&logoColor=FF334F)](https://www.linkedin.com/in/aryan-agrawal-51533b266)
+[![Email](https://img.shields.io/badge/CONTACT-0B0C10?style=for-the-badge&logo=gmail&logoColor=FF334F)](mailto:aryanbindal86@gmail.com)
 
-<br/><br/>
+<br/>
 
-<h3>「 Create what doesn't exist. Understand what does. 」</h3>
+![Profile Views](https://komarev.com/ghpvc/?username=aryanbindal89&color=FF334F&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/aryanbindal89?style=flat-square&color=FF334F&labelColor=0B0C10&label=FOLLOWERS)
+![Stars](https://img.shields.io/github/stars/aryanbindal89?style=flat-square&color=FF334F&labelColor=0B0C10&label=STARS)
+![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faryanbindal89&query=%24.public_repos&label=REPOSITORIES&color=FF334F&labelColor=0B0C10&style=flat-square)
 
-<sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; ARTIFICIAL INTELLIGENCE &nbsp; / &nbsp; CYBERSECURITY</sub>
+<br/>
+
+<h3>「 I build because imagination deserves an interface. 」</h3>
+
+<br/>
+
+[Identity](#01--identity) ·
+[Expertise](#02--core-domains) ·
+[Projects](#03--project-laboratory) ·
+[Technology](#04--technical-ecosystem) ·
+[Analytics](#06--engineering-telemetry)
 
 </div>
 
-<img src="./assets/banners/divider.svg" width="100%"/>
+---
 
-<!-- 01 : IDENTITY -->
+<!-- IDENTITY -->
 
-## ⌬ 01. Behind the Screen
+## 01 // Identity
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="top">
 
-### Hey, I'm Aryan.
+### Beyond the keyboard.
 
-A Computer Science undergraduate with a passion for building intelligent software, understanding digital systems and exploring the boundaries of technology.
+Hey, I'm **Aryan Agrawal**, a Computer Science undergraduate exploring the intersection of software engineering, artificial intelligence and cybersecurity.
 
-I believe that great engineering begins with asking better questions.
+I enjoy building applications that solve real problems, understanding the architecture behind digital systems and discovering what technology can become.
 
-```python
-class Developer:
-    name = "Aryan Agrawal"
-    location = "India"
-    interests = [
-        "Artificial Intelligence",
-        "Cybersecurity",
-        "Software Engineering"
-    ]
-    mindset = "Never stop exploring"
-    mission = "Build with purpose"
+For me, programming isn't just about making things work. It's about making things possible.
+
+**My interests**
+
+- Engineering intelligent digital products.
+- Understanding and securing complex systems.
+- Exploring AI and emerging technologies.
+- Solving challenging computational problems.
+
+</td>
+<td width="40%" valign="top">
+
+### Identity.json
+
+```json
+{
+  "name": "Aryan Agrawal",
+  "location": "India",
+  "role": "Developer",
+  "domains": [
+    "Software Engineering",
+    "Artificial Intelligence",
+    "Cybersecurity"
+  ],
+  "mindset": "Always learning",
+  "status": "Building",
+  "curiosity": "Unlimited"
+}
 ```
 
 </td>
-<td width="42%" align="center" valign="middle">
-
-<img src="./assets/animations/developer.png" width="100%" alt="Developer workspace"/>
-
-<br/><br/>
-
-<sub>THE WORLD IS FULL OF PROBLEMS.</sub>
-
-<sub>ENGINEERING IS HOW WE ANSWER.</sub>
-
-</td>
 </tr>
 </table>
 
-<div align="center">
+<details>
+<summary><b>⌘ Open Developer Terminal</b></summary>
 
-<img src="./assets/animations/terminal.svg" width="100%" alt="Developer terminal"/>
+<br/>
 
-</div>
+```bash
+┌──(aryan㉿nexus)-[~]
+└─$ whoami
 
-<img src="./assets/banners/divider.svg" width="100%"/>
+Aryan Agrawal
+Developer. Explorer. Problem Solver.
 
-<!-- 02 : DOMAINS -->
+┌──(aryan㉿nexus)-[~]
+└─$ cat /etc/philosophy
 
-## ⌬ 02. My Technology Universe
+[+] Understand before you implement.
+[+] Question before you accept.
+[+] Build before you judge.
+[+] Learn before you claim expertise.
 
-<div align="center">
+┌──(aryan㉿nexus)-[~]
+└─$ uptime
 
-<img src="./assets/animations/universe.svg" width="100%" alt="Technology universe"/>
+Curiosity running indefinitely.
+Learning process active.
+Imagination service operational.
 
-</div>
+┌──(aryan㉿nexus)-[~]
+└─$ _
+```
+
+</details>
+
+---
+
+<!-- CORE DOMAINS -->
+
+## 02 // Core Domains
 
 <table>
 <tr>
 <td width="33%" align="center" valign="top">
 
-<img width="55" src="https://skillicons.dev/icons?i=react&theme=dark"/>
+<sub>MODULE / 01</sub>
 
-### DEVELOPMENT
+<br/><br/>
 
-Full Stack Applications
+<img width="65" src="https://skillicons.dev/icons?i=react&theme=dark"/>
 
-Backend Architecture
+### ENGINEERING
 
-REST API Integration
+Designing and developing functional, scalable and meaningful software.
 
-Database Management
+`Full Stack`
 
-<sub>BUILDING THE EXPERIENCE</sub>
+`Backend Architecture`
+
+`REST APIs`
+
+`Database Systems`
+
+<br/>
+
+**BUILD WHAT MATTERS**
 
 </td>
 <td width="33%" align="center" valign="top">
 
-<img width="55" src="https://skillicons.dev/icons?i=python&theme=dark"/>
+<sub>MODULE / 02</sub>
+
+<br/><br/>
+
+<img width="65" src="https://skillicons.dev/icons?i=python&theme=dark"/>
 
 ### INTELLIGENCE
 
-Generative AI
+Exploring how machines can understand, generate and assist.
 
-LLM Applications
+`Generative AI`
 
-AI-powered Automation
+`LLM Applications`
 
-Machine Learning
+`AI Automation`
 
-<sub>EXPLORING THE INTELLIGENCE</sub>
+`Machine Learning`
+
+<br/>
+
+**THINK BEYOND LOGIC**
 
 </td>
 <td width="33%" align="center" valign="top">
 
-<img width="55" src="https://skillicons.dev/icons?i=kali&theme=dark"/>
+<sub>MODULE / 03</sub>
 
-### CYBERSECURITY
+<br/><br/>
 
-Web Application Security
+<img width="65" src="https://skillicons.dev/icons?i=kali&theme=dark"/>
 
-Ethical Hacking
+### SECURITY
 
-CTF Challenges
+Understanding digital systems, their weaknesses and how to defend them.
 
-Responsible Bug Bounty
+`Web Security`
 
-<sub>UNDERSTANDING THE SYSTEM</sub>
+`Ethical Hacking`
+
+`CTF Challenges`
+
+`Bug Bounty Learning`
+
+<br/>
+
+**UNDERSTAND TO DEFEND**
 
 </td>
 </tr>
 </table>
 
-<img src="./assets/banners/divider.svg" width="100%"/>
-
-<!-- 03 : EXPERIENCE -->
-
-## ⌬ 03. Experience & Milestones
-
-<details open>
-<summary><b>◈ Technical Support Internship | GAO Group of Companies</b></summary>
-
 <br/>
-
-**Domain:** Technical Support
-
-Developing professional experience in technical problem-solving, communication and technology-related workflows.
-
-</details>
-
-<details open>
-<summary><b>◈ Ideathon | Second Position</b></summary>
-
-<br/>
-
-Secured second position in an ideathon through innovative problem-solving, idea development and teamwork.
-
-</details>
-
-<details>
-<summary><b>◈ Hackathons & Capture The Flag Challenges</b></summary>
-
-<br/>
-
-Exploring real-world problem statements, collaborative development, cybersecurity challenges and logical problem-solving through competitive events.
-
-</details>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/IDEATHON-2ND_POSITION-FF4655?style=for-the-badge&labelColor=161616"/>
-<img src="https://img.shields.io/badge/HACKATHONS-BUILDER-FF4655?style=for-the-badge&labelColor=161616"/>
-<img src="https://img.shields.io/badge/CTF-EXPLORER-FF4655?style=for-the-badge&labelColor=161616"/>
+> *A developer creates systems. A security researcher questions them. A curious mind does both.*
 
 </div>
 
-<img src="./assets/banners/divider.svg" width="100%"/>
+---
 
-<!-- 04 : PROJECTS -->
+<!-- PROJECT LABORATORY -->
 
-## ⌬ 04. The Project Archive
+## 03 // Project Laboratory
 
 <div align="center">
 
-<i>Every project begins with a question. Every solution begins with curiosity.</i>
+<sub>WHERE IDEAS BECOME ENGINEERING</sub>
+
+</div>
+
+### Featured Experiment
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+<sub>PROJECT_001 / ARTIFICIAL INTELLIGENCE</sub>
+
+<h2>AIChat</h2>
+
+An AI-powered conversational application designed to make intelligent assistance accessible through a simple and intuitive interface.
+
+**Key features**
+
+- Intelligent conversational responses
+- User authentication
+- Persistent conversation history
+- Gemini API integration
+- Django-powered backend
+
+<br/>
+
+[![Explore](https://img.shields.io/badge/EXPLORE_PROJECT-FF334F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryanbindal89/AIChat)
+
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="https://skillicons.dev/icons?i=python,django,sqlite&theme=dark"/>
 
 <br/><br/>
 
-<a href="https://github.com/aryanbindal89/AIChat">
-<img width="85%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=AIChat&hide_border=false&border_color=303030&bg_color=101010&title_color=FF4655&icon_color=FF4655&text_color=E6E6E6&border_radius=8" alt="AIChat repository"/>
-</a>
-
-</div>
+![AI](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-0B0C10?style=flat-square&logo=googlegemini&logoColor=FF334F)
 
 <br/>
+
+![Backend](https://img.shields.io/badge/BACKEND_ENGINEERING-0B0C10?style=flat-square&logo=django&logoColor=FF334F)
+
+</td>
+</tr>
+</table>
+
+### Selected Works
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<sub>01 / ARTIFICIAL INTELLIGENCE</sub>
-
-### AIChat
-
-AI-powered conversational platform with intelligent responses, user authentication and persistent chat history.
-
-<img src="https://skillicons.dev/icons?i=python,django,sqlite&theme=dark"/>
-
-[Explore Repository ↗](https://github.com/aryanbindal89/AIChat)
-
-</td>
-<td width="50%" valign="top">
-
-<sub>02 / DEVELOPER PRODUCTIVITY</sub>
+<sub>02 / DEVELOPER INTELLIGENCE</sub>
 
 ### CodeMentor AI
 
-An intelligent code review assistant helping developers understand, debug and improve their code.
+AI-powered code analysis, debugging assistance and intelligent code review.
 
 <img src="https://skillicons.dev/icons?i=python,django&theme=dark"/>
 
-</td>
-</tr>
+`Developer Tools` `GenAI`
 
-<tr>
+</td>
 <td width="50%" valign="top">
 
-<sub>03 / HEALTHCARE TECHNOLOGY</sub>
+<sub>03 / HEALTHCARE INNOVATION</sub>
 
 ### CareLoop
 
-A digital healthcare platform connecting patients with registered local doctors and clinics.
+Connecting patients with registered local doctors and clinics through an accessible digital platform.
 
 <img src="https://skillicons.dev/icons?i=react,django&theme=dark"/>
 
-</td>
-<td width="50%" valign="top">
-
-<sub>04 / BUSINESS AUTOMATION</sub>
-
-### Compliance Assistant
-
-Simplifying regulatory compliance, document management and renewal tracking for small businesses.
-
-<img src="https://skillicons.dev/icons?i=django,js,sqlite&theme=dark"/>
+`Healthcare` `Full Stack`
 
 </td>
 </tr>
@@ -282,42 +312,74 @@ Simplifying regulatory compliance, document management and renewal tracking for 
 <tr>
 <td width="50%" valign="top">
 
-<sub>05 / SOCIAL INNOVATION</sub>
+<sub>04 / BUSINESS INTELLIGENCE</sub>
+
+### Small Business Compliance Assistant
+
+Simplifying business compliance, document management and renewal tracking.
+
+<img src="https://skillicons.dev/icons?i=django,js&theme=dark"/>
+
+`Automation` `Business Tech`
+
+</td>
+<td width="50%" valign="top">
+
+<sub>05 / SOCIAL IMPACT</sub>
 
 ### RescueGrid
 
-A disaster-management platform concept for connecting victims, volunteers and emergency response teams.
+A disaster-management platform concept connecting victims, volunteers and emergency response teams.
 
-`Social Impact` `Disaster Management`
+`Disaster Management`
+
+`Social Innovation`
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <sub>06 / EDUCATION TECHNOLOGY</sub>
 
 ### SkillShare
 
-A peer-to-peer learning platform designed to connect students through knowledge and skill exchange.
+A peer-to-peer learning platform for exchanging skills and discovering learning opportunities.
 
 <img src="https://skillicons.dev/icons?i=react,django&theme=dark"/>
+
+`EdTech` `Collaboration`
+
+</td>
+<td width="50%" valign="top">
+
+<sub>07 / DEFENSIVE SECURITY</sub>
+
+### Windows Active Firewall
+
+A Python-based project exploring firewall automation and defensive network security.
+
+<img src="https://skillicons.dev/icons?i=python,windows&theme=dark"/>
+
+`Cybersecurity` `Automation`
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>◈ Explore more experiments and projects</b></summary>
+<summary><b>⌘ Access Extended Project Archive</b></summary>
 
 <br/>
 
-| Project | Domain |
+| Experiment | Domain |
 |:---|:---|
 | College Event Hub | Event Management |
-| Hotel Management System | Backend Development |
-| Windows Active Firewall | Defensive Security |
+| Hotel Management System | Backend Engineering |
 | Human Movement Analysis | Computer Vision |
-| Drone Simulation | Robotics Exploration |
-| Yaadon Ka Lifafa | Web Development |
+| Drone Simulation | Robotics |
+| Yaadon Ka Lifafa | Web Engineering |
 
 </details>
 
@@ -325,240 +387,395 @@ A peer-to-peer learning platform designed to connect students through knowledge 
 
 <br/>
 
-<a href="https://github.com/aryanbindal89?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_COMPLETE_ARCHIVE-FF4655?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![All Projects](https://img.shields.io/badge/ACCESS_COMPLETE_PROJECT_ARCHIVE-0B0C10?style=for-the-badge&logo=github&logoColor=FF334F)](https://github.com/aryanbindal89?tab=repositories)
 
 </div>
 
-<img src="./assets/banners/divider.svg" width="100%"/>
+---
 
-<!-- PHILOSOPHY -->
+<!-- MANIFESTO -->
 
 <div align="center">
 
-<img src="./assets/quotes/philosophy.svg" width="100%" alt="Developer philosophy"/>
+<sub>PERSONAL MANIFESTO / 001</sub>
+
+<h2>
+Technology is the tool.<br/>
+Curiosity is the engine.<br/>
+Creation is the destination.
+</h2>
+
+<code>Think. Question. Build. Repeat.</code>
 
 </div>
 
-<!-- 05 : TECH STACK -->
+---
 
-## ⌬ 05. Technical Arsenal
+<!-- TECHNOLOGY -->
 
-<div align="center">
+## 04 // Technical Ecosystem
 
-<sub>01 / PROGRAMMING LANGUAGES</sub>
+<table>
+<tr>
+<td align="center" width="30%">
 
-<br/><br/>
+**Programming**
+
+</td>
+<td align="center">
 
 <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts&theme=dark"/>
 
-<br/><br/>
+</td>
+</tr>
 
-<sub>02 / WEB ENGINEERING</sub>
+<tr>
+<td align="center">
 
-<br/><br/>
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,django,html,css,tailwind,bootstrap,vite&theme=dark"/>
+</td>
+<td align="center">
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite&theme=dark"/>
 
-<sub>03 / DATABASE SYSTEMS</sub>
+</td>
+</tr>
 
-<br/><br/>
+<tr>
+<td align="center">
 
-<img src="https://skillicons.dev/icons?i=sqlite,postgres&theme=dark"/>
+**Backend & Data**
 
-<br/><br/>
+</td>
+<td align="center">
 
-<sub>04 / DEVELOPMENT ENVIRONMENT</sub>
+<img src="https://skillicons.dev/icons?i=django,sqlite,postgres&theme=dark"/>
 
-<br/><br/>
+</td>
+</tr>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,kali,windows,npm&theme=dark"/>
+<tr>
+<td align="center">
 
-<br/><br/>
+**Development Tools**
 
-<sub>05 / ARTIFICIAL INTELLIGENCE</sub>
+</td>
+<td align="center">
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,figma&theme=dark"/>
 
-<img src="https://img.shields.io/badge/Generative_AI-161616?style=for-the-badge&logoColor=FF4655"/>
-<img src="https://img.shields.io/badge/Gemini_API-161616?style=for-the-badge&logo=googlegemini&logoColor=FF4655"/>
-<img src="https://img.shields.io/badge/Hugging_Face-161616?style=for-the-badge&logo=huggingface&logoColor=FF4655"/>
-<img src="https://img.shields.io/badge/LLM_Applications-161616?style=for-the-badge"/>
+</td>
+</tr>
 
-<br/><br/>
+<tr>
+<td align="center">
 
-<sub>06 / CYBERSECURITY TOOLKIT</sub>
+**Operating Systems**
 
-<br/><br/>
+</td>
+<td align="center">
 
-<img src="https://img.shields.io/badge/Burp_Suite-161616?style=for-the-badge&logo=burpsuite&logoColor=FF4655"/>
-<img src="https://img.shields.io/badge/Wireshark-161616?style=for-the-badge&logo=wireshark&logoColor=FF4655"/>
-<img src="https://img.shields.io/badge/Nmap-161616?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OWASP-161616?style=for-the-badge&logo=owasp&logoColor=FF4655"/>
+<img src="https://skillicons.dev/icons?i=linux,kali,windows,bash&theme=dark"/>
 
-</div>
-
-<img src="./assets/banners/divider.svg" width="100%"/>
-
-<!-- 06 : ANALYTICS -->
-
-## ⌬ 06. Engineering Analytics
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<sub>THE NUMBERS BEHIND THE JOURNEY</sub>
+### Artificial Intelligence Ecosystem
+
+![Gemini](https://img.shields.io/badge/Gemini_API-0B0C10?style=for-the-badge&logo=googlegemini&logoColor=FF334F)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0B0C10?style=for-the-badge&logo=huggingface&logoColor=FF334F)
+![GenAI](https://img.shields.io/badge/Generative_AI-0B0C10?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM_Applications-0B0C10?style=for-the-badge)
+
+### Cybersecurity Ecosystem
+
+![Kali](https://img.shields.io/badge/Kali_Linux-0B0C10?style=for-the-badge&logo=kalilinux&logoColor=FF334F)
+![Burp](https://img.shields.io/badge/Burp_Suite-0B0C10?style=for-the-badge&logo=burpsuite&logoColor=FF334F)
+![Wireshark](https://img.shields.io/badge/Wireshark-0B0C10?style=for-the-badge&logo=wireshark&logoColor=FF334F)
+![Nmap](https://img.shields.io/badge/Nmap-0B0C10?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP-0B0C10?style=for-the-badge&logo=owasp&logoColor=FF334F)
+
+</div>
+
+---
+
+<!-- EXPERIENCE -->
+
+## 05 // Beyond the Screen
+
+<table>
+<tr>
+<td width="15%" align="center">
+
+<h1>🥈</h1>
+
+</td>
+<td>
+
+### Ideathon | Second Position
+
+Recognized for innovative thinking, collaborative problem-solving and idea development.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<h1>💼</h1>
+
+</td>
+<td>
+
+### GAO Group of Companies
+
+**Technical Support Internship**
+
+Developing professional experience in technical problem-solving and communication.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<h1>⚡</h1>
+
+</td>
+<td>
+
+### Hackathons & CTF Challenges
+
+Exploring real-world problems, collaborative engineering and cybersecurity through competitive events.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- GITHUB ANALYTICS -->
+
+## 06 // Engineering Telemetry
+
+<div align="center">
+
+<sub>THE DIGITAL FOOTPRINT OF CONTINUOUS LEARNING</sub>
 
 <br/><br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryanbindal89&show_icons=true&hide_border=true&bg_color=101010&title_color=FF4655&icon_color=FF4655&text_color=E6E6E6&ring_color=FF4655&border_radius=8&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryanbindal89&show_icons=true&hide_border=false&border_color=292C35&bg_color=0B0C10&title_color=FF334F&icon_color=FF334F&text_color=E5E7EB&ring_color=FF334F&border_radius=8&rank_icon=github" alt="GitHub statistics"/>
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=aryanbindal89&hide_border=true&background=101010&ring=FF4655&fire=FF4655&currStreakLabel=FF4655&sideNums=E6E6E6&sideLabels=E6E6E6&dates=999999&currStreakNum=FFFFFF&border_radius=8" alt="Contribution streak"/>
-
-<br/><br/>
-
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanbindal89&layout=donut&hide_border=true&bg_color=101010&title_color=FF4655&text_color=E6E6E6&border_radius=8" alt="Top languages"/>
-
-<img width="55%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aryanbindal89&theme=github_dark&utcOffset=5.5" alt="Productive time"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=aryanbindal89&hide_border=false&border=292C35&background=0B0C10&ring=FF334F&fire=FF334F&currStreakLabel=FF334F&sideNums=FFFFFF&sideLabels=E5E7EB&dates=8B949E&currStreakNum=FFFFFF&border_radius=8" alt="GitHub streak"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aryanbindal89&bg_color=101010&color=FF4655&line=FF4655&point=FFFFFF&area=true&area_color=FF4655&hide_border=true&custom_title=THE%20ENGINEERING%20TIMELINE" alt="Contribution timeline"/>
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanbindal89&layout=donut&hide_border=false&border_color=292C35&bg_color=0B0C10&title_color=FF334F&text_color=E5E7EB&border_radius=8&langs_count=8" alt="Language statistics"/>
+
+<img width="57%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aryanbindal89&theme=radical&utcOffset=5.5" alt="Productive hours"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aryanbindal89&bg_color=0B0C10&color=FF334F&line=FF334F&point=FFFFFF&area=true&area_color=FF334F&hide_border=false&border_color=292C35&radius=8&custom_title=ENGINEERING%20ACTIVITY%20TIMELINE" alt="Contribution activity"/>
+
+<br/>
+
+<sub>EVERY COMMIT REPRESENTS A MOMENT OF CREATION.</sub>
 
 </div>
 
 <details>
-<summary><b>◈ Expand detailed developer analytics</b></summary>
+<summary><b>⌘ Expand Advanced Analytics</b></summary>
 
 <br/>
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryanbindal89&theme=github_dark"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryanbindal89&theme=radical"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryanbindal89&theme=github_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryanbindal89&theme=radical"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aryanbindal89&theme=github_dark"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=aryanbindal89&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aryanbindal89&theme=radical"/>
 
 </div>
 
 </details>
 
-<img src="./assets/banners/divider.svg" width="100%"/>
-
-<!-- 07 : CONTRIBUTION GAME -->
-
-## ⌬ 07. Contribution Playground
-
-<div align="center">
-
-<!--
-Uncomment this picture block after the snake workflow
-has generated the files in the output branch.
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryanbindal89/aryanbindal89/output/github-contribution-grid-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aryanbindal89/aryanbindal89/output/github-contribution-grid-snake.svg"/>
-<img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/aryanbindal89/aryanbindal89/output/github-contribution-grid-snake.svg"/>
-</picture>
--->
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryanbindal89&theme=github_dark" width="100%" alt="Contribution history"/>
-
-<sub>ONE COMMIT AT A TIME. ONE STEP CLOSER.</sub>
-
-</div>
-
-<img src="./assets/banners/divider.svg" width="100%"/>
-
-<!-- 08 : CURRENT FOCUS -->
-
-## ⌬ 08. What's Running Right Now?
-
-```text
-╭──────────────────────────────────────────────────╮
-│                 ACTIVE PROCESSES                 │
-├──────────────────────────────────────────────────┤
-│                                                  │
-│  ● Generative AI & LLMs          EXPLORING        │
-│  ● Full Stack Development       BUILDING         │
-│  ● Ethical Hacking              LEARNING         │
-│  ● Data Structures              PRACTICING       │
-│  ● Machine Learning             EXPLORING        │
-│  ○ Advanced System Design       QUEUED           │
-│  ○ Cloud & DevOps               QUEUED           │
-│                                                  │
-├──────────────────────────────────────────────────┤
-│  SYSTEM STATUS : CONTINUOUS IMPROVEMENT          │
-╰──────────────────────────────────────────────────╯
-```
-
-<div align="center">
-
-<img src="./assets/quotes/motivation.svg" width="100%" alt="Developer mindset"/>
-
-</div>
-
-<img src="./assets/banners/divider.svg" width="100%"/>
-
-<!-- 09 : QUOTES -->
-
-## ⌬ 09. A Thought Beyond Technology
-
-<div align="center">
-
-<h3>
-The greatest thing about knowledge<br/>
-is that there is always more to discover.
-</h3>
+<details>
+<summary><b>⌘ Open GitHub Achievement Vault</b></summary>
 
 <br/>
 
-<img width="75%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Developer quote"/>
+<div align="center">
 
-<br/><br/>
-
-<code>while (curiosity) { learn(); build(); evolve(); }</code>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=aryanbindal89&theme=radical&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6"/>
 
 </div>
 
-<img src="./assets/banners/divider.svg" width="100%"/>
+</details>
 
-<!-- 10 : CONNECT -->
+---
+
+<!-- CURRENT LEARNING -->
+
+## 07 // Evolution Protocol
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+### Active Learning Processes
+
+```text
+PROCESS                    STATE
+────────────────────────────────────
+Full Stack Development     BUILDING
+Generative AI              EXPLORING
+Cybersecurity              LEARNING
+Data Structures            PRACTICING
+Machine Learning           EXPLORING
+System Design              QUEUED
+Cloud & DevOps             QUEUED
+────────────────────────────────────
+CORE SYSTEM                EVOLVING
+```
+
+</td>
+<td width="45%" valign="top">
+
+### The Next Chapter
+
+- Build more intelligent applications.
+- Develop stronger cybersecurity fundamentals.
+- Improve algorithmic problem-solving.
+- Explore scalable software architecture.
+- Contribute to meaningful open-source projects.
+- Turn ambitious ideas into real products.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- DEVELOPER PHILOSOPHY -->
+
+## 08 // The Human Behind the Machine
 
 <div align="center">
 
-<h2>Let's Build Something That Matters.</h2>
+<h3>Things I believe in.</h3>
 
-I am open to meaningful collaborations, innovative projects,<br/>
-open-source contributions and conversations about technology.
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 01
+
+**Curiosity**
+
+Never stop asking why.
+
+</td>
+<td width="50%" align="center">
+
+### 02
+
+**Discipline**
+
+Small efforts compound into extraordinary results.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 03
+
+**Creativity**
+
+The best solutions begin beyond conventional thinking.
+
+</td>
+<td width="50%" align="center">
+
+### 04
+
+**Integrity**
+
+Knowledge becomes meaningful when used responsibly.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<br/>
+
+<img width="75%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Developer quote"/>
+
+<br/><br/>
+
+<h3>
+"I am not defined by what I already know.<br/>
+I am defined by what I am willing to discover."
+</h3>
+
+</div>
+
+---
+
+<!-- CONNECTION -->
+
+## 09 // Open Communication Channel
+
+<div align="center">
+
+<h2>Let's create something worth remembering.</h2>
+
+Open to collaborations, technical discussions, innovative ideas,<br/>
+open-source development and meaningful engineering opportunities.
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/aryan-agrawal-51533b266">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-161616?style=for-the-badge&logo=linkedin&logoColor=FF4655"/>
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-FF334F?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="mailto:aryanbindal86@gmail.com">
-<img src="https://img.shields.io/badge/SAY_HELLO-161616?style=for-the-badge&logo=gmail&logoColor=FF4655"/>
-</a>
-<a href="https://github.com/aryanbindal89">
-<img src="https://img.shields.io/badge/FOLLOW_MY_JOURNEY-161616?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/START_A_CONVERSATION-0B0C10?style=for-the-badge&logo=gmail&logoColor=FF334F"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=FF4655&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+universe.;The+story+is+still+being+written.;See+you+in+the+next+commit." alt="Closing message"/>
+```python
+while curiosity:
+    learn()
+    build()
+    question()
+    improve()
+```
 
-<img src="./assets/banners/footer.svg" width="100%" alt="Developer footer"/>
+<br/>
 
-<sub>DESIGNED WITH CURIOSITY · ENGINEERED WITH PURPOSE</sub>
+<sub>END OF TRANSMISSION / THE JOURNEY CONTINUES</sub>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=FF334F&center=true&vCenter=true&width=750&lines=Thank+you+for+exploring+my+universe.;Stay+curious.+Stay+original.;The+best+version+of+me+is+still+being+written.;See+you+in+the+next+commit..." alt="Closing animation"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF334F,50:351019,100:0B0C10&height=140&section=footer"/>
+
+<sub>© ARYAN AGRAWAL &nbsp; | &nbsp; ENGINEERED WITH CURIOSITY</sub>
 
 </div>
 
-<!-- END OF PROJECT NEXUS -->
+<!-- NEXUS / END OF SOURCE -->
