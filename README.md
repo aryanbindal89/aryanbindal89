@@ -13,6 +13,8 @@
 [![GitHub followers](https://img.shields.io/github/followers/aryanbindal89?label=Followers&style=flat-square&color=58A6FF&labelColor=0D1117)](https://github.com/aryanbindal89?tab=followers)
 &nbsp;
 [![GitHub stars](https://img.shields.io/github/stars/aryanbindal89?label=Total%20Stars&style=flat-square&color=58A6FF&labelColor=0D1117)](https://github.com/aryanbindal89)
+&nbsp;
+[![Open to work](https://img.shields.io/badge/Open_to-Internships-1F6FEB?style=flat-square&labelColor=0D1117)](https://www.linkedin.com/in/aryan-agrawal-51533b266)
 
 </div>
 
@@ -46,38 +48,57 @@ class Aryan(Developer):
 
 <div align="center">
 
-**Languages**
+<h4>Languages</h4>
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css&theme=dark" alt="Languages"/>
+<table><tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python"/><br/><sub><b>Python</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java"/><br/><sub><b>Java</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C"/><br/><sub><b>C</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++"/><br/><sub><b>C++</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3"/><br/><sub><b>CSS3</b></sub></td>
+</tr></table>
 
-<br/><br/>
+<h4>Frontend</h4>
 
-**Frontend**
+<table><tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React"/><br/><sub><b>React</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS"/><br/><sub><b>Tailwind CSS</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap"/><br/><sub><b>Bootstrap</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite"/><br/><sub><b>Vite</b></sub></td>
+</tr></table>
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite&theme=dark" alt="Frontend"/>
+<h4>Backend & Databases</h4>
 
-<br/><br/>
+<table><tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="Django"/><br/><sub><b>Django</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite"/><br/><sub><b>SQLite</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/render/white" width="40" height="48" alt="Render"/><br/><sub><b>Render</b></sub></td>
+</tr></table>
 
-**Backend & Databases**
+<h4>AI & Security</h4>
 
-<img src="https://skillicons.dev/icons?i=django,postgres,sqlite&theme=dark" alt="Backend and databases"/>
+<table><tr>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/googlegemini" width="40" height="48" alt="Google Gemini"/><br/><sub><b>Gemini</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/huggingface" width="40" height="48" alt="Hugging Face"/><br/><sub><b>Hugging Face</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=kali" width="48" height="48" alt="Kali Linux"/><br/><sub><b>Kali Linux</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/burpsuite" width="40" height="48" alt="Burp Suite"/><br/><sub><b>Burp Suite</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/wireshark" width="40" height="48" alt="Wireshark"/><br/><sub><b>Wireshark</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/owasp/white" width="40" height="48" alt="OWASP"/><br/><sub><b>OWASP</b></sub></td>
+</tr></table>
 
-<br/><br/>
+<h4>Tools & Platforms</h4>
 
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,kali,windows&theme=dark" alt="Tools and platforms"/>
-
-<br/><br/>
-
-**AI, Security & Cloud**
-
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+<table><tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git"/><br/><sub><b>Git</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=windows" width="48" height="48" alt="Windows"/><br/><sub><b>Windows</b></sub></td>
+</tr></table>
 
 <br/>
 
@@ -96,13 +117,10 @@ class Aryan(Developer):
 
 <div align="center">
 
-<a href="https://github.com/aryanbindal89/Coading-Enviroment-Aryan-IDE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=Coading-Enviroment-Aryan-IDE&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="Aryan IDE"/>
-</a>
-&nbsp;
-<a href="https://github.com/aryanbindal89/Aryan-s-Portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=Aryan-s-Portfolio&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="Portfolio"/>
-</a>
+<a href="https://github.com/aryanbindal89/Coading-Enviroment-Aryan-IDE"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=Coading-Enviroment-Aryan-IDE&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="Aryan IDE"/></a>
+<a href="https://github.com/aryanbindal89/Aryan-s-Portfolio"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=Aryan-s-Portfolio&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="Portfolio"/></a>
+<a href="https://github.com/aryanbindal89/SmallBiz-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=SmallBiz-AI&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="SmallBiz AI"/></a>
+<a href="https://github.com/aryanbindal89/AIChat"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=AIChat&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="AIChat"/></a>
 
 </div>
 
@@ -130,12 +148,12 @@ class Aryan(Developer):
 
 ## 🏆 Experience & Achievements
 
-| | |
-|:--|:--|
-| 💼 **Technical Support Intern** | GAO Group of Companies |
-| 🥈 **Ideathon** | Runner-up |
-| ⚡ **Hackathons** | Team-based product building under time pressure |
-| 🛡️ **CTF Competitions** | Web, network and forensics challenges |
+| | | |
+|:--|:--|:--|
+| 💼 | **Technical Support Intern** | GAO Group of Companies |
+| 🥈 | **Ideathon — Runner-up** | Idea to pitch-ready solution |
+| ⚡ | **Hackathons** | Team-based product building under time pressure |
+| 🛡️ | **CTF Competitions** | Web, network and forensics challenges |
 
 ---
 
@@ -143,17 +161,23 @@ class Aryan(Developer):
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aryanbindal89&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF&count_private=true&include_all_commits=true&border_radius=10" height="165" alt="GitHub stats"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanbindal89&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=10" height="165" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aryanbindal89&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF&border_radius=10" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanbindal89&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="Top languages"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=aryanbindal89&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&border_radius=10" width="500" alt="GitHub streak"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aryanbindal89&theme=github_dark" alt="Top languages by commit"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryanbindal89&theme=github_dark" alt="Top languages by repo"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryanbindal89&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area_color=1F6FEB&area=true&hide_border=true&radius=10" width="96%" alt="Contribution graph"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=aryanbindal89&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&border_radius=10" alt="GitHub streak"/>
+
+<br/><br/>
+
+**Contribution Graph**
+
+<img width="96%" src="https://ghchart.rshah.org/1F6FEB/aryanbindal89" alt="Contribution graph"/>
 
 </div>
 
@@ -163,7 +187,7 @@ class Aryan(Developer):
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=aryanbindal89&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%" alt="GitHub trophies"/>
+<img width="100%" src="https://github-trophies.vercel.app/?username=aryanbindal89&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies"/>
 
 </div>
 
