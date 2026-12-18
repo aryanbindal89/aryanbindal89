@@ -1,198 +1,230 @@
-<!-- ==================== HEADER ==================== -->
-
 <div align="center">
 
-<img width="100%" src="./assets/header.svg" alt="Aryan Agrawal — Full Stack Developer · AI Builder · Security Enthusiast"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=220&section=header&text=Aryan%20Agrawal&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Builder%20%C2%B7%20Security%20Enthusiast&descSize=18&descAlignY=58" width="100%" alt="Aryan Agrawal"/>
 
-<a href="https://github.com/aryanbindal89">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=34D399&center=true&vCenter=true&width=700&height=50&lines=Full+Stack+Developer+%7C+React+%2B+Django;Building+with+Generative+AI+%26+LLMs;Cybersecurity+%26+CTF+Enthusiast;Always+Learning%2C+Always+Building" alt="Typing SVG"/>
-</a>
+<br/>
 
-<p>
-  <a href="https://www.linkedin.com/in/aryan-agrawal-51533b266"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:aryanbindal86@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/aryanbindal89/Aryan-s-Portfolio"><img src="https://img.shields.io/badge/Portfolio-065F46?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"/></a>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=CSE+Student+%40+GLA+University;Full+Stack+Developer+%7C+React+%2B+Django;Building+with+Generative+AI+%26+LLMs;Cybersecurity+%26+CTF+Player;Ship+it.+Break+it.+Make+it+better.)](https://github.com/aryanbindal89)
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=aryanbindal89&color=34D399&style=flat-square&label=Profile+Views" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/aryanbindal89?style=flat-square&color=34D399&label=Followers" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/aryanbindal89?style=flat-square&color=34D399&label=Stars" alt="Stars"/>
-</p>
+<br/>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=aryanbindal89&color=58A6FF&style=flat-square&label=Profile+Views)](https://github.com/aryanbindal89)
+&nbsp;
+[![GitHub followers](https://img.shields.io/github/followers/aryanbindal89?label=Followers&style=flat-square&color=58A6FF&labelColor=0D1117)](https://github.com/aryanbindal89?tab=followers)
+&nbsp;
+[![GitHub stars](https://img.shields.io/github/stars/aryanbindal89?label=Total%20Stars&style=flat-square&color=58A6FF&labelColor=0D1117)](https://github.com/aryanbindal89)
 
 </div>
 
-<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
+---
 
-<!-- ==================== ABOUT ME ==================== -->
+<img align="right" alt="Coding" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt=""/> About Me
+## 👨‍💻 About Me
 
-<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+```python
+class Aryan(Developer):
+    name      = "Aryan Agrawal"
+    role      = "CSE Student · Full Stack Developer"
+    education = "B.Tech CSE @ GLA University"
+    stack     = ["React", "Django", "Python", "Three.js"]
+    exploring = ["Generative AI", "System Design", "Bug Bounty"]
+    motto     = "Build end to end. Understand why it works."
+```
 
-I'm a **Computer Science and Engineering** student at **GLA University** who builds at the intersection of **software engineering, artificial intelligence and cybersecurity**.
-
-I like building things end to end and understanding *why* they work, how to improve them, and what happens when you push their limits.
-
-- 🔭 Currently building an **AI-powered desktop IDE** and a **3D developer portfolio**
-- 🤖 Exploring **Generative AI**, LLM applications and AI-assisted developer tools
-- 🛡️ Learning security from both sides: developer and researcher
+- 🎓 **B.Tech CSE** student at **GLA University**
+- 💻 **Full Stack Developer** building with **React** and **Django**
+- 🤖 Building **Generative AI** and LLM-powered developer tools
+- 🛡️ Learning security from both sides: **developer and researcher**
 - 💼 Former **Technical Support Intern** at GAO Group of Companies
-- 🥈 **Ideathon runner-up**; regular at hackathons and CTFs
-- 🤝 Open to **internships, collaborations and open-source work**
+- 🥈 **Ideathon runner-up**, regular at hackathons and CTFs
 
 <br clear="right"/>
 
-<div align="center">
-  <img width="85%" src="./assets/terminal.svg" alt="Animated terminal: whoami, tech stack, current projects and mission"/>
-</div>
+---
 
-<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
-
-<!-- ==================== TECH STACK ==================== -->
-
-## 🛠️ Tech Stack
+## 🛠️ Tech Arsenal
 
 <div align="center">
 
-**Languages**<br/><br/>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts&theme=dark&perline=8" alt="Languages"/>
+**Languages**
 
-<br/><br/>**Frontend**<br/><br/>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite,threejs&theme=dark&perline=8" alt="Frontend"/>
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=58A6FF)
+![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=58A6FF)
+![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=58A6FF)
+![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=58A6FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=58A6FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=58A6FF)
 
-<br/><br/>**Backend & Databases**<br/><br/>
-<img src="https://skillicons.dev/icons?i=django,sqlite,postgres&theme=dark&perline=8" alt="Backend"/>
+**Frontend**
 
-<br/><br/>**Tools & Platforms**<br/><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,kali,windows&theme=dark&perline=8" alt="Tools"/>
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=58A6FF)
+![Three.js](https://img.shields.io/badge/Three.js-0D1117?style=for-the-badge&logo=threedotjs&logoColor=58A6FF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=58A6FF)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0D1117?style=for-the-badge&logo=bootstrap&logoColor=58A6FF)
+![Vite](https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=58A6FF)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=58A6FF)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=58A6FF)
 
-<br/><br/>**AI & Security**<br/><br/>
-<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
-<img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge" alt="Nmap"/>
-<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
+**Backend & Databases**
+
+![Django](https://img.shields.io/badge/Django-0D1117?style=for-the-badge&logo=django&logoColor=58A6FF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=58A6FF)
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=58A6FF)
+![Render](https://img.shields.io/badge/Render-0D1117?style=for-the-badge&logo=render&logoColor=58A6FF)
+
+**AI & Security**
+
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=58A6FF)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=58A6FF)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=58A6FF)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=58A6FF)
+![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=58A6FF)
+![OWASP](https://img.shields.io/badge/OWASP-0D1117?style=for-the-badge&logo=owasp&logoColor=58A6FF)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=58A6FF)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)
+![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=58A6FF)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=58A6FF)
+
+**Core Strengths**
+
+![Full Stack](https://img.shields.io/badge/Full_Stack_Development-1F6FEB?style=for-the-badge)
+![Gen AI](https://img.shields.io/badge/Generative_AI-1F6FEB?style=for-the-badge)
+![Security](https://img.shields.io/badge/Web_Security-1F6FEB?style=for-the-badge)
+![DSA](https://img.shields.io/badge/DSA_%26_Problem_Solving-1F6FEB?style=for-the-badge)
 
 </div>
 
-<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
-
-<!-- ==================== PROJECTS ==================== -->
+---
 
 ## 🚀 Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/aryanbindal89/Coading-Enviroment-Aryan-IDE"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=Coading-Enviroment-Aryan-IDE&bg_color=0D1117&title_color=34D399&icon_color=34D399&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="Aryan IDE"/></a>
-<a href="https://github.com/aryanbindal89/Aryan-s-Portfolio"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=Aryan-s-Portfolio&bg_color=0D1117&title_color=34D399&icon_color=34D399&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="3D Portfolio"/></a>
-<a href="https://github.com/aryanbindal89/SmallBiz-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=SmallBiz-AI&bg_color=0D1117&title_color=34D399&icon_color=34D399&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="SmallBiz AI"/></a>
-<a href="https://github.com/aryanbindal89/AIChat"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=AIChat&bg_color=0D1117&title_color=34D399&icon_color=34D399&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="AIChat"/></a>
-<a href="https://github.com/aryanbindal89/CloudFire"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=CloudFire&bg_color=0D1117&title_color=34D399&icon_color=34D399&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="CloudFire"/></a>
-<a href="https://github.com/aryanbindal89/skill-share"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=skill-share&bg_color=0D1117&title_color=34D399&icon_color=34D399&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="SkillShare"/></a>
+<a href="https://github.com/aryanbindal89/Coading-Enviroment-Aryan-IDE">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=Coading-Enviroment-Aryan-IDE&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="Aryan IDE"/>
+</a>
+&nbsp;
+<a href="https://github.com/aryanbindal89/Aryan-s-Portfolio">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aryanbindal89&repo=Aryan-s-Portfolio&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="3D Portfolio"/>
+</a>
 
 </div>
 
-<details>
-<summary><b>📂 More projects</b></summary>
 <br/>
 
-| Project | Description | Tech |
-|:---|:---|:---|
-| 💻 **CodeMentor AI** | AI-powered code review and debugging assistant | Python, Django, GenAI |
-| 🏥 **CareLoop** | Healthcare platform connecting patients with local doctors and clinics | React, Django |
-| 🚨 **RescueGrid** | Disaster management and emergency coordination platform concept | Social Impact |
-| 🛡️ **Windows Active Firewall** | Firewall automation and defensive security project | Python |
-| 📦 [**Order Tracking System**](https://github.com/aryanbindal89/Order_Traking_System) | Hackathon project for real-time order tracking | TypeScript |
-| 📝 [**Instant Meeting Summariser**](https://github.com/aryanbindal89/Instant_Meeting_Summariser) | Quick summaries of meeting content | HTML, JS |
-| 🎁 [**Gifted Moments**](https://github.com/aryanbindal89/GiftShop-Website) | Responsive gift store website | HTML, CSS, JS |
-| 📅 **College Event Hub** | Centralized college event management platform | Django |
-| 🏨 **Hotel Management System** | Digital hotel management application | Django, SQLite |
-| 👁️ **Human Movement Analysis** | Human movement analysis with computer vision | Python |
-| 💌 **Yaadon Ka Lifafa** | Web development project | Django |
-| 🚁 **Drone Simulation** | Exploring virtual drone systems | Robotics |
-
-</details>
+| Project | What it does | Stack |
+|:--|:--|:--|
+| [💻 Aryan IDE](https://github.com/aryanbindal89/Coading-Enviroment-Aryan-IDE) | AI-powered desktop coding environment | JavaScript · AI |
+| [🌐 3D Portfolio](https://github.com/aryanbindal89/Aryan-s-Portfolio) | Interactive 3D developer portfolio | React · Three.js |
+| [🏪 SmallBiz AI](https://github.com/aryanbindal89/SmallBiz-AI) | AI assistant for small business owners | Python · Gen AI |
+| [💬 AIChat](https://github.com/aryanbindal89/AIChat) | Conversational AI chat application | LLMs |
+| [☁️ CloudFire](https://github.com/aryanbindal89/CloudFire) | Cloud-based web project | Web |
+| [🤝 SkillShare](https://github.com/aryanbindal89/skill-share) | Platform for sharing and learning skills | Web |
+| [📦 Order Tracking System](https://github.com/aryanbindal89/Order_Traking_System) | Real-time order tracking, built at a hackathon | TypeScript |
+| [📝 Meeting Summariser](https://github.com/aryanbindal89/Instant_Meeting_Summariser) | Instant summaries of meeting content | HTML · JS |
+| [🎁 Gifted Moments](https://github.com/aryanbindal89/GiftShop-Website) | Responsive gift store website | HTML · CSS · JS |
 
 <div align="center">
 
-[![View all repositories](https://img.shields.io/badge/View_All_Repositories-065F46?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryanbindal89?tab=repositories)
+[![View all repositories](https://img.shields.io/badge/View_All_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/aryanbindal89?tab=repositories)
 
 </div>
 
-<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
-
-<!-- ==================== EXPERIENCE ==================== -->
+---
 
 ## 🏆 Experience & Achievements
 
 | | |
-|:---|:---|
+|:--|:--|
 | 💼 **Technical Support Intern** | GAO Group of Companies |
-| 🥈 **Ideathon** | Second position |
+| 🥈 **Ideathon** | Runner-up |
 | ⚡ **Hackathons** | Team-based product building under time pressure |
-| 🛡️ **CTF Competitions** | Hands-on web, network and forensics challenges |
+| 🛡️ **CTF Competitions** | Web, network and forensics challenges |
 
-<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
-
-<!-- ==================== GITHUB STATS ==================== -->
+---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aryanbindal89&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=34D399&icon_color=34D399&text_color=C9D1D9&border_color=30363D&ring_color=34D399&border_radius=10" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanbindal89&layout=compact&langs_count=8&bg_color=0D1117&title_color=34D399&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=aryanbindal89&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF&count_private=true&include_all_commits=true&border_radius=10" height="165" alt="GitHub stats"/>
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanbindal89&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=10" height="165" alt="Top languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=aryanbindal89&background=0D1117&border=30363D&ring=34D399&fire=34D399&currStreakLabel=34D399&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&border_radius=10" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=aryanbindal89&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&border_radius=10" width="500" alt="GitHub streak"/>
 
 <br/><br/>
 
-<!-- Generated daily by .github/workflows/snake.yml -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryanbindal89/aryanbindal89/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aryanbindal89/aryanbindal89/output/github-snake.svg"/>
-  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/aryanbindal89/aryanbindal89/output/github-snake-dark.svg"/>
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryanbindal89&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area_color=1F6FEB&area=true&hide_border=true&radius=10" width="96%" alt="Contribution graph"/>
 
 </div>
 
-<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
+---
 
-<!-- ==================== CURRENT FOCUS ==================== -->
-
-## 🌱 Currently Exploring
+## 🥇 GitHub Trophies
 
 <div align="center">
 
-![GenAI](https://img.shields.io/badge/Generative_AI_%26_LLMs-161B22?style=flat-square&logo=openai&logoColor=34D399)
-![Security](https://img.shields.io/badge/Bug_Bounty-161B22?style=flat-square&logo=hackthebox&logoColor=34D399)
-![DSA](https://img.shields.io/badge/DSA-161B22?style=flat-square&logo=leetcode&logoColor=34D399)
-![ML](https://img.shields.io/badge/Machine_Learning-161B22?style=flat-square&logo=scikitlearn&logoColor=34D399)
-![System Design](https://img.shields.io/badge/System_Design-161B22?style=flat-square&logo=databricks&logoColor=34D399)
-![Open Source](https://img.shields.io/badge/Open_Source-161B22?style=flat-square&logo=opensourceinitiative&logoColor=34D399)
+<img src="https://github-profile-trophy.vercel.app/?username=aryanbindal89&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%" alt="GitHub trophies"/>
 
 </div>
 
-<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
+---
 
-<!-- ==================== FOOTER ==================== -->
+## ⚡ Right Now I'm...
+
+```
+ 💻  Building an AI-powered desktop IDE       →  Developer tools, reimagined
+ 🌐  Shipping a 3D developer portfolio        →  React + Three.js
+ 🤖  Working with Generative AI & LLMs        →  Practical AI products
+ 🛡️  Hunting bugs and playing CTFs            →  Thinking like an attacker
+ 🧮  Sharpening DSA & System Design           →  Strong fundamentals
+ 🤝  Open to internships & collaborations     →  Let's build something
+```
+
+---
+
+## 💬 Words I Work By
 
 <div align="center">
 
-<img width="70%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Developer quote"/>
+> *"Build it end to end, understand why it works, then push it until it breaks."*
+>
+> **— Aryan Agrawal**
 
-<br/><br/>
+<br/>
 
-**Open to internships, collaborations and meaningful opportunities. Let's build something great.**
+> *"First, solve the problem. Then, write the code."* — John Johnson
 
-<a href="https://www.linkedin.com/in/aryan-agrawal-51533b266"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:aryanbindal86@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:34D399,50:065F46,100:0D1117&height=130&section=footer" alt=""/>
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/aryanbindal89)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/aryan-agrawal-51533b266)
+[![Gmail](https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:aryanbindal86@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=react&logoColor=58A6FF)](https://github.com/aryanbindal89/Aryan-s-Portfolio)
+
+<br/>
+
+*Open to internships, collaborations and meaningful opportunities.*
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1F6FEB,100:0D1117&height=130&section=footer&text=Build.%20Break.%20Learn.%20Repeat.&fontSize=18&fontColor=ffffff&fontAlignY=65" width="100%" alt=""/>
 
 </div>
