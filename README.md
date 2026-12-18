@@ -138,20 +138,6 @@ aryan = Developer(
 
 <img src="https://streak-stats.demolab.com/?user=aryanbindal89&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&border_radius=12" width="500"/>
 
-<br/><br/>
-
-<img src="https://ghchart.rshah.org/1F6FEB/aryanbindal89" width="96%"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-trophies.vercel.app/?username=aryanbindal89&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%"/>
-
 </div>
 
 ---
