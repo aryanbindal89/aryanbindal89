@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="Animated terminal introducing Aryan Agrawal">
+  <defs>
+    <clipPath id="c0"><rect x="178" y="58" height="30" width="0"><animate attributeName="width" from="0" to="80" begin="0.65s" dur="0.5s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c1"><rect x="178" y="133" height="30" width="0"><animate attributeName="width" from="0" to="160" begin="2.05s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="178" y="333" height="30" width="0"><animate attributeName="width" from="0" to="150" begin="4.25s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="178" y="408" height="30" width="0"><animate attributeName="width" from="0" to="150" begin="5.85s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <style>
+      text{font-family:SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:16px;fill:#C9D1D9}
+      .blink{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="538" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <path d="M1 13a12 12 0 0 1 12-12h874a12 12 0 0 1 12 12v27H1z" fill="#161B22"/>
+  <line x1="1" y1="40" x2="899" y2="40" stroke="#30363D"/>
+  <circle cx="24" cy="21" r="6.5" fill="#FF5F56"/><circle cx="46" cy="21" r="6.5" fill="#FFBD2E"/><circle cx="68" cy="21" r="6.5" fill="#27C93F"/>
+  <text x="450" y="26" text-anchor="middle" fill="#8B949E" style="font-size:13px">aryan@github: ~</text>
+  <g opacity="0"><set attributeName="opacity" to="1" begin="0.4s" fill="freeze"/><text x="30" y="80"><tspan fill="#34D399">aryan@github</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$</tspan></text><text x="178" y="80" fill="#E6EDF3" clip-path="url(#c0)">whoami</text></g>
+  <text x="30" y="110" opacity="0" xml:space="preserve"><tspan fill="#C9D1D9">Aryan Agrawal · CS &amp; Engineering @ GLA University · India</tspan><set attributeName="opacity" to="1" begin="1.3s" fill="freeze"/></text>
+  <g opacity="0"><set attributeName="opacity" to="1" begin="1.8s" fill="freeze"/><text x="30" y="155"><tspan fill="#34D399">aryan@github</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$</tspan></text><text x="178" y="155" fill="#E6EDF3" clip-path="url(#c1)">cat stack.json</text></g>
+  <text x="30" y="185" opacity="0" xml:space="preserve"><tspan fill="#C9D1D9">{</tspan><set attributeName="opacity" to="1" begin="2.9s" fill="freeze"/></text>
+  <text x="30" y="210" opacity="0" xml:space="preserve">  <tspan fill="#79C0FF">"frontend"</tspan><tspan fill="#C9D1D9">: [</tspan><tspan fill="#A5D6FF">"React"</tspan>, <tspan fill="#A5D6FF">"TypeScript"</tspan>, <tspan fill="#A5D6FF">"Tailwind"</tspan>, <tspan fill="#A5D6FF">"Three.js"</tspan><tspan fill="#C9D1D9">],</tspan><set attributeName="opacity" to="1" begin="3.05s" fill="freeze"/></text>
+  <text x="30" y="235" opacity="0" xml:space="preserve">  <tspan fill="#79C0FF">"backend"</tspan><tspan fill="#C9D1D9">:  [</tspan><tspan fill="#A5D6FF">"Python"</tspan>, <tspan fill="#A5D6FF">"Django"</tspan>, <tspan fill="#A5D6FF">"PostgreSQL"</tspan>, <tspan fill="#A5D6FF">"REST"</tspan><tspan fill="#C9D1D9">],</tspan><set attributeName="opacity" to="1" begin="3.1999999999999997s" fill="freeze"/></text>
+  <text x="30" y="260" opacity="0" xml:space="preserve">  <tspan fill="#79C0FF">"ai"</tspan><tspan fill="#C9D1D9">:       [</tspan><tspan fill="#A5D6FF">"Gemini"</tspan>, <tspan fill="#A5D6FF">"Hugging Face"</tspan>, <tspan fill="#A5D6FF">"LLM apps"</tspan><tspan fill="#C9D1D9">],</tspan><set attributeName="opacity" to="1" begin="3.3499999999999996s" fill="freeze"/></text>
+  <text x="30" y="285" opacity="0" xml:space="preserve">  <tspan fill="#79C0FF">"security"</tspan><tspan fill="#C9D1D9">: [</tspan><tspan fill="#A5D6FF">"Burp Suite"</tspan>, <tspan fill="#A5D6FF">"Wireshark"</tspan>, <tspan fill="#A5D6FF">"Nmap"</tspan>, <tspan fill="#A5D6FF">"Kali"</tspan><tspan fill="#C9D1D9">]</tspan><set attributeName="opacity" to="1" begin="3.4999999999999996s" fill="freeze"/></text>
+  <text x="30" y="310" opacity="0" xml:space="preserve"><tspan fill="#C9D1D9">}</tspan><set attributeName="opacity" to="1" begin="3.6499999999999995s" fill="freeze"/></text>
+  <g opacity="0"><set attributeName="opacity" to="1" begin="4s" fill="freeze"/><text x="30" y="355"><tspan fill="#34D399">aryan@github</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$</tspan></text><text x="178" y="355" fill="#E6EDF3" clip-path="url(#c2)">ls ./building</text></g>
+  <text x="30" y="385" opacity="0" xml:space="preserve"><tspan fill="#58A6FF" font-weight="bold">Aryan-IDE/   3D-Portfolio/   SmallBiz-AI/   CloudFire/   SkillShare/</tspan><set attributeName="opacity" to="1" begin="5.1s" fill="freeze"/></text>
+  <g opacity="0"><set attributeName="opacity" to="1" begin="5.6s" fill="freeze"/><text x="30" y="430"><tspan fill="#34D399">aryan@github</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$</tspan></text><text x="178" y="430" fill="#E6EDF3" clip-path="url(#c3)">echo $MISSION</text></g>
+  <text x="30" y="460" opacity="0" xml:space="preserve"><tspan fill="#34D399">"Create technology that matters."</tspan><set attributeName="opacity" to="1" begin="6.7s" fill="freeze"/></text>
+  <g opacity="0"><set attributeName="opacity" to="1" begin="7.2s" fill="freeze"/><text x="30" y="505"><tspan fill="#34D399">aryan@github</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$</tspan></text><rect x="178" y="489" width="10" height="20" fill="#34D399" class="blink"/></g>
+</svg>

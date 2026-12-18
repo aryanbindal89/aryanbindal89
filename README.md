@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:065F46,100:34D399&height=230&section=header&text=Aryan%20Agrawal&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20Builder%20%E2%80%A2%20Security%20Enthusiast&descSize=17&descAlignY=60&animation=twinkling" alt="Aryan Agrawal"/>
+<img width="100%" src="./assets/header.svg" alt="Aryan Agrawal — Full Stack Developer · AI Builder · Security Enthusiast"/>
 
 <a href="https://github.com/aryanbindal89">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=34D399&center=true&vCenter=true&width=700&height=50&lines=Full+Stack+Developer+%7C+React+%2B+Django;Building+with+Generative+AI+%26+LLMs;Cybersecurity+%26+CTF+Enthusiast;Always+Learning%2C+Always+Building" alt="Typing SVG"/>
@@ -22,11 +22,11 @@
 
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
 
 <!-- ==================== ABOUT ME ==================== -->
 
-## 👨‍💻 About Me
+## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt=""/> About Me
 
 <img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
@@ -43,18 +43,11 @@ I like building things end to end and understanding *why* they work, how to impr
 
 <br clear="right"/>
 
-```python
-class Aryan:
-    role      = "Full Stack Developer & CS Undergraduate"
-    location  = "India 🇮🇳"
-    stack     = ["Python", "Django", "React", "TypeScript", "Java"]
-    exploring = ["Generative AI", "LLMs", "Cybersecurity", "System Design"]
+<div align="center">
+  <img width="85%" src="./assets/terminal.svg" alt="Animated terminal: whoami, tech stack, current projects and mission"/>
+</div>
 
-    def purpose(self):
-        return "Create technology that matters."
-```
-
----
+<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
 
 <!-- ==================== TECH STACK ==================== -->
 
@@ -85,7 +78,7 @@ class Aryan:
 
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
 
 <!-- ==================== PROJECTS ==================== -->
 
@@ -129,7 +122,7 @@ class Aryan:
 
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
 
 <!-- ==================== EXPERIENCE ==================== -->
 
@@ -142,7 +135,7 @@ class Aryan:
 | ⚡ **Hackathons** | Team-based product building under time pressure |
 | 🛡️ **CTF Competitions** | Hands-on web, network and forensics challenges |
 
----
+<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
 
 <!-- ==================== GITHUB STATS ==================== -->
 
@@ -168,7 +161,7 @@ class Aryan:
 
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
 
 <!-- ==================== CURRENT FOCUS ==================== -->
 
@@ -185,7 +178,7 @@ class Aryan:
 
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/divider.svg" alt=""/></p>
 
 <!-- ==================== FOOTER ==================== -->
 

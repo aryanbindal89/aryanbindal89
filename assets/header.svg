@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Aryan Agrawal - Full Stack Developer, AI Builder, Security Enthusiast">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.55" stop-color="#0B1D19"/>
+      <stop offset="1" stop-color="#053B2E"/>
+    </linearGradient>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="0.5" stop-color="#D1FAE5"/>
+      <stop offset="1" stop-color="#10B981"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glowA"><stop offset="0" stop-color="#10B981" stop-opacity="0.45"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0" stop-color="#06B6D4" stop-opacity="0.30"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#34D399" stroke-opacity="0.07"/>
+    </pattern>
+    <filter id="neon" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <style>
+      .mono{font-family:SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace}
+      .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .in{opacity:0;animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+      .d1{animation-delay:.2s}.d2{animation-delay:.6s}.d3{animation-delay:1s}
+      .d4{animation-delay:1.3s}.d5{animation-delay:1.45s}.d6{animation-delay:1.6s}.d7{animation-delay:1.75s}
+      @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      .blink{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .spin{transform-origin:1060px 90px;animation:spin 30s linear infinite}
+      .spin2{transform-origin:140px 250px;animation:spin 24s linear infinite reverse}
+      @keyframes spin{to{transform:rotate(360deg)}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect x="-40" y="-40" width="1280" height="400" fill="url(#grid)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="40 40" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <circle cx="220" cy="60" r="300" fill="url(#glowA)">
+      <animate attributeName="cx" values="220;460;220" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="280" r="280" fill="url(#glowB)">
+      <animate attributeName="cx" values="1000;780;1000" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- decorative orbits -->
+    <g class="spin" fill="none" stroke="#34D399" stroke-opacity="0.25">
+      <circle cx="1060" cy="90" r="60" stroke-dasharray="4 10"/>
+      <circle cx="1060" cy="90" r="90" stroke-dasharray="2 14"/>
+      <circle cx="1060" cy="0" r="5" fill="#34D399" fill-opacity="0.8" stroke="none"/>
+    </g>
+    <g class="spin2" fill="none" stroke="#06B6D4" stroke-opacity="0.25">
+      <circle cx="140" cy="250" r="70" stroke-dasharray="3 12"/>
+      <circle cx="210" cy="250" r="4" fill="#06B6D4" fill-opacity="0.8" stroke="none"/>
+    </g>
+
+    <!-- rising particles -->
+    <g fill="#34D399">
+      <circle cx="90" r="2"><animate attributeName="cy" values="340;-10" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="9s" repeatCount="indefinite"/></circle>
+      <circle cx="260" r="1.5"><animate attributeName="cy" values="340;-10" dur="7s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="7s" begin="2s" repeatCount="indefinite"/></circle>
+      <circle cx="380" r="2.5"><animate attributeName="cy" values="340;-10" dur="11s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="11s" begin="1s" repeatCount="indefinite"/></circle>
+      <circle cx="520" r="1.5"><animate attributeName="cy" values="340;-10" dur="8s" begin="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="8s" begin="4s" repeatCount="indefinite"/></circle>
+      <circle cx="690" r="2"><animate attributeName="cy" values="340;-10" dur="10s" begin="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="10s" begin="3s" repeatCount="indefinite"/></circle>
+      <circle cx="820" r="1.5"><animate attributeName="cy" values="340;-10" dur="7.5s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="7.5s" begin="0.5s" repeatCount="indefinite"/></circle>
+      <circle cx="950" r="2.5"><animate attributeName="cy" values="340;-10" dur="12s" begin="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.6;0" dur="12s" begin="5s" repeatCount="indefinite"/></circle>
+      <circle cx="1120" r="2"><animate attributeName="cy" values="340;-10" dur="9.5s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="9.5s" begin="1.5s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- content -->
+    <text x="600" y="82" text-anchor="middle" class="mono in d1" font-size="18" fill="#34D399" fill-opacity="0.85">&lt;hello world /&gt;<tspan class="blink">_</tspan></text>
+    <text x="600" y="160" text-anchor="middle" class="sans in d2" font-size="76" font-weight="800" letter-spacing="5" fill="url(#shine)" filter="url(#neon)">ARYAN AGRAWAL</text>
+    <rect x="480" y="182" width="240" height="3" rx="1.5" fill="url(#shine)" class="in d2"/>
+    <text x="600" y="222" text-anchor="middle" class="sans in d3" font-size="22" fill="#C9D1D9" letter-spacing="1">Full Stack Developer  ·  AI Builder  ·  Security Enthusiast</text>
+
+    <g class="mono" font-size="14" text-anchor="middle">
+      <g class="in d4"><rect x="276" y="250" width="150" height="32" rx="16" fill="#34D399" fill-opacity="0.08" stroke="#34D399" stroke-opacity="0.5"/><text x="351" y="271" fill="#A7F3D0">React + Django</text></g>
+      <g class="in d5"><rect x="442" y="250" width="150" height="32" rx="16" fill="#34D399" fill-opacity="0.08" stroke="#34D399" stroke-opacity="0.5"/><text x="517" y="271" fill="#A7F3D0">Generative AI</text></g>
+      <g class="in d6"><rect x="608" y="250" width="150" height="32" rx="16" fill="#34D399" fill-opacity="0.08" stroke="#34D399" stroke-opacity="0.5"/><text x="683" y="271" fill="#A7F3D0">Cybersecurity</text></g>
+      <g class="in d7"><rect x="774" y="250" width="150" height="32" rx="16" fill="#34D399" fill-opacity="0.08" stroke="#34D399" stroke-opacity="0.5"/><text x="849" y="271" fill="#A7F3D0">Open Source</text></g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="url(#shine)" stroke-opacity="0.45" stroke-width="2"/>
+</svg>
